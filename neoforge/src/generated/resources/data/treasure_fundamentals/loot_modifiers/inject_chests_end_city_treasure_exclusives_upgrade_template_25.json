@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_table",
+  "condition": {
+    "type": "neoforge:loot_table_id",
+    "loot_table_id": "minecraft:chests/end_city_treasure"
+  },
+  "priority": 0,
+  "table": "treasure_fundamentals:exclusives/upgrade_template_25"
+}

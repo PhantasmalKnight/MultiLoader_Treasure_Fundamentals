@@ -7,12 +7,12 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.storage.loot.LootTable;
 
 public enum LootTier {
-    TIER_1("tiers/tier_1.json"),
+    TIER_1("tiers/tier_1"),
     TIER_1_5("tiers/tier_1_5"),
     TIER_2("tiers/tier_2"),
     TIER_3("tiers/tier_3"),
     TIER_3_5("tiers/tier_3_5"),
-    TIER_5("tiers/tier_4");
+    TIER_4("tiers/tier_4");
 
     private final ResourceKey<LootTable> tableKey;
 
@@ -23,7 +23,7 @@ public enum LootTier {
         );
     }
 
-    public ResourceKey<LootTable> TableKey() {
+    public ResourceKey<LootTable> tableKey() {
         return tableKey;
     }
 }
