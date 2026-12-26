@@ -4,11 +4,11 @@
     {
       "rolls": 1,
       "entries": [
-        { "type": "minecraft:item", "name": "minecraft:bow", "weight": 16 },
-        { "type": "minecraft:item", "name": "minecraft:leather_helmet", "weight": 10 },
-        { "type": "minecraft:item", "name": "minecraft:leather_chestplate", "weight": 8 },
-        { "type": "minecraft:item", "name": "minecraft:leather_leggings", "weight": 8 },
-        { "type": "minecraft:item", "name": "minecraft:leather_boots", "weight": 10 }
+        { "type": "minecraft:item", "name": "minecraft:bow", "weight": 30 },
+        { "type": "minecraft:item", "name": "minecraft:leather_helmet", "weight": 18 },
+        { "type": "minecraft:item", "name": "minecraft:leather_chestplate", "weight": 17 },
+        { "type": "minecraft:item", "name": "minecraft:leather_leggings", "weight": 17 },
+        { "type": "minecraft:item", "name": "minecraft:leather_boots", "weight": 18 }
       ]
     }
   ]

@@ -2,115 +2,32 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "rolls": {
-        "type": "minecraft:uniform",
-        "min": 2,
-        "max": 4
-      },
+      "rolls": { "type": "minecraft:uniform", "min": 4, "max": 5 },
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:bread",
-          "weight": 18,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": { "type": "minecraft:uniform", "min": 1, "max": 3 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:apple",
-          "weight": 14,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": { "type": "minecraft:uniform", "min": 1, "max": 3 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:potato",
-          "weight": 14,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": { "type": "minecraft:uniform", "min": 2, "max": 4 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:coal",
-          "weight": 16,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": { "type": "minecraft:uniform", "min": 2, "max": 5 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:raw_copper",
-          "weight": 14,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": { "type": "minecraft:uniform", "min": 1, "max": 4 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:copper_ingot",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": { "type": "minecraft:uniform", "min": 1, "max": 2 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:raw_iron",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": { "type": "minecraft:uniform", "min": 1, "max": 2 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:iron_ingot",
-          "weight": 5
-        }
+        { "type": "minecraft:item", "name": "minecraft:bread", "weight": 18, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 5 } } },
+        { "type": "minecraft:item", "name": "minecraft:apple", "weight": 14, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 3 } } },
+        { "type": "minecraft:item", "name": "minecraft:potato", "weight": 14, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 4 } } },
+        { "type": "minecraft:item", "name": "minecraft:coal", "weight": 16, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 5 } } },
+        { "type": "minecraft:item", "name": "minecraft:raw_copper", "weight": 14, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 4 } } },
+        { "type": "minecraft:item", "name": "minecraft:raw_iron", "weight": 11, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 2 } } },
+        { "type": "minecraft:item", "name": "minecraft:copper_ingot", "weight": 8, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 2 } } },
+        { "type": "minecraft:item", "name": "minecraft:iron_ingot", "weight": 5 }
       ]
     },
     {
-      "rolls": 1,
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.65
-        }
-      ],
+      "rolls": 2,
+      "condition": { "type": "minecraft:random_chance", "chance": 0.65 },
       "entries": [
-        { "type": "minecraft:item", "name": "minecraft:stone_pickaxe", "weight": 12 },
-        { "type": "minecraft:item", "name": "minecraft:stone_axe", "weight": 10 },
-        { "type": "minecraft:item", "name": "minecraft:stone_shovel", "weight": 10 },
+        { "type": "minecraft:item", "name": "minecraft:stone_pickaxe", "weight": 8 },
+        { "type": "minecraft:item", "name": "minecraft:stone_axe", "weight": 8 },
         { "type": "minecraft:item", "name": "minecraft:stone_sword", "weight": 8 },
-        { "type": "minecraft:item", "name": "minecraft:bucket", "weight": 10 },
+        { "type": "minecraft:item", "name": "minecraft:stone_shovel", "weight": 8 },
         { "type": "minecraft:item", "name": "minecraft:bow", "weight": 10 },
-        { "type": "minecraft:item", "name": "minecraft:leather_helmet", "weight": 8 },
-        { "type": "minecraft:item", "name": "minecraft:leather_chestplate", "weight": 6 },
-        { "type": "minecraft:item", "name": "minecraft:leather_leggings", "weight": 6 },
-        { "type": "minecraft:item", "name": "minecraft:leather_boots", "weight": 8 }
+        { "type": "minecraft:item", "name": "minecraft:bucket", "weight": 10 },
+        { "type": "minecraft:item", "name": "minecraft:leather_helmet", "weight": 13 },
+        { "type": "minecraft:item", "name": "minecraft:leather_chestplate", "weight": 11 },
+        { "type": "minecraft:item", "name": "minecraft:leather_leggings", "weight": 11 },
+        { "type": "minecraft:item", "name": "minecraft:leather_boots", "weight": 13 }
       ]
     }
   ]

@@ -31,6 +31,8 @@ public final class TreasureRegistry {
     public static final ResourceKey<LootTable> EXCLUSIVE_UPGRADE_50 = modTable("exclusives/upgrade_template_50");
     public static final ResourceKey<LootTable> EXCLUSIVE_UPGRADE_25 = modTable("exclusives/upgrade_template_25");
     public static final ResourceKey<LootTable> EXCLUSIVE_UPGRADE_5 = modTable("exclusives/upgrade_template_5");
+    public static final ResourceKey<LootTable> EXCLUSIVE_WITHER_SKULL_25 = modTable("exclusives/wither_skull_25");
+
 
     public static final Map<ResourceKey<LootTable>, ChestEntry> CHEST_ENTRIES = Map.ofEntries(
             //Villager House and Extras
@@ -44,14 +46,14 @@ public final class TreasureRegistry {
             Map.entry(vanillaChest("chests/village/village_temple"), entry(LootTier.TIER_1)),
 
             //Villager Professions with Flavor Overlays
-            Map.entry(vanillaChest("chests/village/village_weaponsmith"), entry(LootTier.TIER_1)),
-            Map.entry(vanillaChest("chests/village/village_toolsmith"), entry(LootTier.TIER_1)),
-            Map.entry(vanillaChest("chests/village/village_armorer"), entry(LootTier.TIER_1)),
-            Map.entry(vanillaChest("chests/village/village_butcher"), entry(LootTier.TIER_1)),
-            Map.entry(vanillaChest("chests/village/village_fisher"), entry(LootTier.TIER_1)),
-            Map.entry(vanillaChest("chests/village/village_fletcher"), entry(LootTier.TIER_1)),
-            Map.entry(vanillaChest("chests/village/village_sheperd"), entry(LootTier.TIER_1)),
-            Map.entry(vanillaChest("chests/village/village_tannery"), entry(LootTier.TIER_1)),
+            Map.entry(vanillaChest("chests/village/village_weaponsmith"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_SMITH)),
+            Map.entry(vanillaChest("chests/village/village_toolsmith"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_SMITH)),
+            Map.entry(vanillaChest("chests/village/village_armorer"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_SMITH)),
+            Map.entry(vanillaChest("chests/village/village_butcher"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_FLETCHER)),
+            Map.entry(vanillaChest("chests/village/village_fisher"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_BUTCHER)),
+            Map.entry(vanillaChest("chests/village/village_fletcher"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_FLETCHER)),
+            Map.entry(vanillaChest("chests/village/village_shepherd"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_BUTCHER)),
+            Map.entry(vanillaChest("chests/village/village_tannery"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_BUTCHER)),
 
             //Miscellaneous Structures
             Map.entry(vanillaChest("chests/igloo_chest"), entry(LootTier.TIER_1)),
@@ -75,7 +77,7 @@ public final class TreasureRegistry {
             Map.entry(vanillaChest("chests/buried_treasure"), entry(LootTier.TIER_2)),
 
             // ==================== TIER 3 ====================
-            Map.entry(vanillaChest("chests/nether_bridge"), entry(LootTier.TIER_3)),
+            Map.entry(vanillaChest("chests/nether_bridge"), entry(LootTier.TIER_3, EXCLUSIVE_WITHER_SKULL_25)),
             Map.entry(vanillaChest("chests/stronghold_corridor"), entry(LootTier.TIER_3)),
             Map.entry(vanillaChest("chests/stronghold_crossing"), entry(LootTier.TIER_3)),
             Map.entry(vanillaChest("chests/stronghold_library"), entry(LootTier.TIER_3)),
@@ -87,13 +89,13 @@ public final class TreasureRegistry {
 
             // ==================== TIER 4 ====================
             Map.entry(vanillaChest("chests/bastion_treasure"),
-                    entry(LootTier.TIER_4, EXCLUSIVE_BASTION_GOLD, EXCLUSIVE_UPGRADE_100)),
+                    entry(LootTier.TIER_4, EXCLUSIVE_BASTION_GOLD, EXCLUSIVE_UPGRADE_100, EXCLUSIVE_WITHER_SKULL_25)),
             Map.entry(vanillaChest("chests/bastion_bridge"),
-                    entry(LootTier.TIER_4, EXCLUSIVE_BASTION_GOLD, EXCLUSIVE_UPGRADE_5)),
+                    entry(LootTier.TIER_4, EXCLUSIVE_BASTION_GOLD, EXCLUSIVE_UPGRADE_5, EXCLUSIVE_WITHER_SKULL_25)),
             Map.entry(vanillaChest("chests/bastion_hoglin_stable"),
-                    entry(LootTier.TIER_4, EXCLUSIVE_BASTION_GOLD, EXCLUSIVE_UPGRADE_5)),
+                    entry(LootTier.TIER_4, EXCLUSIVE_BASTION_GOLD, EXCLUSIVE_UPGRADE_5, EXCLUSIVE_WITHER_SKULL_25)),
             Map.entry(vanillaChest("chests/bastion_other"),
-                    entry(LootTier.TIER_4, EXCLUSIVE_BASTION_GOLD, EXCLUSIVE_UPGRADE_5)),
+                    entry(LootTier.TIER_4, EXCLUSIVE_BASTION_GOLD, EXCLUSIVE_UPGRADE_5, EXCLUSIVE_WITHER_SKULL_25)),
             Map.entry(vanillaChest("chests/ancient_city"), entry(LootTier.TIER_4, EXCLUSIVE_UPGRADE_50)),
             Map.entry(vanillaChest("chests/end_city_treasure"), entry(LootTier.TIER_4, EXCLUSIVE_UPGRADE_25))
 
@@ -146,6 +148,7 @@ public final class TreasureRegistry {
             Items.GOLDEN_SPEAR,
             Items.DIAMOND_SPEAR,
             Items.BOW,
+            Items.HEAVY_CORE,
 
 
             //Tools

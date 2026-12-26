@@ -19,7 +19,7 @@ public class ModLootModifierProvider extends GlobalLootModifierProvider {
 
     @Override
     protected void start() {
-        this.add("prune_standardized", new PruneStandardizedLootModifier(Optional.empty(), 0));
+        this.add("prune_standardized", new PruneStandardizedLootModifier(Optional.empty(), 2000));
 
         TreasureRegistry.CHEST_ENTRIES.forEach((targetTable, entry) -> {
             String baseName = targetTable.identifier().getPath().replace('/','_');

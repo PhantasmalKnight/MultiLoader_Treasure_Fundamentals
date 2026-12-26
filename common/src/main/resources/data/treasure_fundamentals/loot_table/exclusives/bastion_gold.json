@@ -2,89 +2,15 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "rolls": {
-        "type": "minecraft:uniform",
-        "min": 1,
-        "max": 2
-      },
+      "rolls": { "type": "minecraft:uniform", "min": 1, "max": 2 },
       "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:gold_ingot",
-          "weight": 18,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": { "type": "minecraft:uniform", "min": 3, "max": 6 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:golden_sword",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:golden_pickaxe",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:golden_helmet",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:golden_chestplate",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:golden_leggings",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:golden_boots",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 }
-            }
-          ]
-        }
+        { "type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 32, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 5, "max": 7 } } },
+        { "type": "minecraft:item", "name": "minecraft:golden_sword", "weight": 14, "modifier": { "type": "minecraft:enchant_with_levels", "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 } } },
+        { "type": "minecraft:item", "name": "minecraft:golden_pickaxe", "weight": 14, "modifier": { "type": "minecraft:enchant_with_levels", "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 } } },
+        { "type": "minecraft:item", "name": "minecraft:golden_helmet", "weight": 10, "modifier": { "type": "minecraft:enchant_with_levels", "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 } } },
+        { "type": "minecraft:item", "name": "minecraft:golden_chestplate", "weight": 10, "modifier": { "type": "minecraft:enchant_with_levels", "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 } } },
+        { "type": "minecraft:item", "name": "minecraft:golden_leggings", "weight": 10, "modifier": { "type": "minecraft:enchant_with_levels", "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 } } },
+        { "type": "minecraft:item", "name": "minecraft:golden_boots", "weight": 10, "modifier": { "type": "minecraft:enchant_with_levels", "levels": { "type": "minecraft:uniform", "min": 20, "max": 30 } } }
       ]
     }
   ]
