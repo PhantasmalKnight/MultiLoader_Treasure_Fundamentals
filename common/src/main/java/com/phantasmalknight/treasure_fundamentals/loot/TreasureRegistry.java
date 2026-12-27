@@ -49,15 +49,16 @@ public final class TreasureRegistry {
             Map.entry(vanillaChest("chests/village/village_weaponsmith"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_SMITH)),
             Map.entry(vanillaChest("chests/village/village_toolsmith"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_SMITH)),
             Map.entry(vanillaChest("chests/village/village_armorer"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_SMITH)),
-            Map.entry(vanillaChest("chests/village/village_butcher"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_FLETCHER)),
+            Map.entry(vanillaChest("chests/village/village_butcher"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_BUTCHER)),
             Map.entry(vanillaChest("chests/village/village_fisher"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_BUTCHER)),
             Map.entry(vanillaChest("chests/village/village_fletcher"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_FLETCHER)),
             Map.entry(vanillaChest("chests/village/village_shepherd"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_BUTCHER)),
-            Map.entry(vanillaChest("chests/village/village_tannery"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_BUTCHER)),
+            Map.entry(vanillaChest("chests/village/village_tannery"), entry(LootTier.TIER_1, FLAVOR_VILLAGE_FLETCHER)),
 
             //Miscellaneous Structures
             Map.entry(vanillaChest("chests/igloo_chest"), entry(LootTier.TIER_1)),
             Map.entry(vanillaChest("chests/abandoned_camp_common_chest"), entry(LootTier.TIER_1)),
+            Map.entry(vanillaChest("barrels/abandoned_camp_barrel"), entry(LootTier.TIER_1)),
 
             // ==================== TIER 1.5 ====================
             Map.entry(vanillaChest("chests/desert_pyramid"), entry(LootTier.TIER_1_5)),
@@ -67,6 +68,8 @@ public final class TreasureRegistry {
             Map.entry(vanillaChest("chests/shipwreck_supply"), entry(LootTier.TIER_1_5)),
             Map.entry(vanillaChest("chests/shipwreck_treasure"), entry(LootTier.TIER_1_5)),
             Map.entry(vanillaChest("chests/abandoned_camp_secret_chest"), entry(LootTier.TIER_1_5)),
+            Map.entry(vanillaChest("chests/trial_chambers/entrance"), entry(LootTier.TIER_1_5)),
+            Map.entry(vanillaChest("chests/trial_chambers/supply"), entry(LootTier.TIER_1_5)),
 
             // ==================== TIER 2 ====================
             Map.entry(vanillaChest("chests/simple_dungeon"), entry(LootTier.TIER_2)),
@@ -75,6 +78,9 @@ public final class TreasureRegistry {
             Map.entry(vanillaChest("chests/underwater_ruin_big"), entry(LootTier.TIER_2)),
             Map.entry(vanillaChest("chests/pillager_outpost"), entry(LootTier.TIER_2)),
             Map.entry(vanillaChest("chests/buried_treasure"), entry(LootTier.TIER_2)),
+            Map.entry(vanillaChest("chests/trial_chambers/corridor"), entry(LootTier.TIER_2)),
+            Map.entry(vanillaChest("chests/trial_chambers/intersection"), entry(LootTier.TIER_2)),
+            Map.entry(vanillaChest("chests/trial_chambers/intersection_barrel"), entry(LootTier.TIER_2)),
 
             // ==================== TIER 3 ====================
             Map.entry(vanillaChest("chests/nether_bridge"), entry(LootTier.TIER_3, EXCLUSIVE_WITHER_SKULL_25)),
