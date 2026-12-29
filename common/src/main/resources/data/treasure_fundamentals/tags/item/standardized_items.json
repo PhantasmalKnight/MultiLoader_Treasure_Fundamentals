@@ -136,6 +136,12 @@
     "minecraft:cooked_rabbit",
 
     "minecraft:golden_apple",
-    "minecraft:enchanted_golden_apple"
+    "minecraft:enchanted_golden_apple",
+
+    {
+      "id": "#alloy_fundamentals:disabled_copper_gear",
+      "required": false
+    }
   ]
 }
+
