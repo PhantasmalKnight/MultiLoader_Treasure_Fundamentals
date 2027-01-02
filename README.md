@@ -19,18 +19,5 @@
 
 ---
 
-## Building from Source
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/PhantasmalKnight/MultiLoader_Treasure_Fundamentals
-   ```
-2. Run Gradle build:
-   ```bash
-   ./gradlew build
-   ```
-3. Output `.jar` files are generated in `fabric/build/libs/` and `neoforge/build/libs/`.
-
----
-
 *Built using [Jared's MultiLoader-Template](https://github.com/jaredlll08/MultiLoader-Template).*
 
